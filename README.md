@@ -6,23 +6,13 @@
 
 <div align="center">
 
+![Awesome BGP & L3 DDoS Mitigation](assets/banner.svg)
 
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![Awesome](https://awesome.re)](https://github.com)
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -118,7 +108,7 @@ This repository tracks the end-to-end BGP & L3/L4 DDoS defense stack:
 
 
 
-> The global DDoS protection and mitigation market exceeds **$4.5 billion** and continues to expand rapidly as multi-terabit IoT botnets and automated carpet-bombing attacks challenge traditional perimeter firewalls. Enterprises and hosting providers combine **cloud Anycast scrubbing networks** (**Cloudflare Magic Transit**, **Akamai Prolexic**, **AWS Shield Advanced**, **Lumen**) and **hybrid on-premise/cloud appliances** (**Netscout Arbor**, **Radware**, **Corero**) with **self-hosted BGP Flowspec & eBPF/XDP pipelines** (**FastNetMon**, **ExaBGP**, **GoBGP**, **XDP**) for sub-second automated mitigation.
+> The global DDoS protection and mitigation market exceeds **$4.5 billion** and continues to expand rapidly as multi-terabit IoT botnets and automated carpet-bombing attacks challenge traditional perimeter firewalls. The sector is **moderately concentrated (oligopolistic) at the Tier-1 Anycast scrubbing layer**—where a handful of hyperscale and carrier networks (**Cloudflare Magic Transit**, **Akamai Prolexic**, **AWS Shield Advanced**, **Lumen**) dominate global volumetric capacity—while remaining **moderately fragmented across hybrid appliances, BGP Flowspec controllers, and open-source eBPF/XDP pipelines** (**FastNetMon**, **ExaBGP**, **GoBGP**, **Cilium XDP**).
 
 
 
@@ -151,3 +141,54 @@ Below is a detailed comparison of commercial cloud scrubbing networks, carrier D
 | **[Netscout Arbor (Sightline & TMS / Cloud)](https://netscout.com)** | **~$1.5B+ Market Cap** (NASDAQ: NTCT; $830M+ annual revenue) | 🌐 The gold standard for ISPs, telcos, and enterprises combining **Arbor Sightline** telemetry/BGP Flowspec, **Threat Mitigation System (TMS)**, and **Arbor Cloud**. | Hybrid on-premise appliances + **15+ Tbps** Arbor Cloud scrubbing network | **Starts ~$3,000–$5,000+/month** (cloud clean-bandwidth tiers; ~$50,000+ appliance + annual subscription) | **14–30 day carrier/enterprise evaluation** (virtual Sightline/TMS lab & Arbor Cloud POC upon inquiry) |
 
 | **[Radware (DefensePro & Cloud DDoS)](https://radware.com)** | **~$950M+ Market Cap** (NASDAQ: RDWR; $275M+ annual revenue) | ⚙️ Behavioral, zero-day L3–L7 DDoS mitigation combining **DefensePro** inline hardware/virtual appliances with **Cloud DDoS Protection** via BGP diversion. | Hybrid inline appliances (up to 400+ Gbps/unit) + **15+ Tbps** global cloud scrubbing | **Starts ~$2,000–$4,000+/month** (cloud tiers; appliance licensing separate) | **14-day interactive trial** & emergency under-attack onboarding (up to 72-hour rapid BGP diversion) |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### 🏆 Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Stars | Category & Core Capabilities |
+|:---|:---|:---|
+| **[cilium/cilium](https://github.com/cilium/cilium)** | [![GitHub stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers) | ⚡ **eBPF / XDP Cloud-Native Networking & Security:** Provides line-rate XDP DDoS mitigation, BGP control plane, and L3/L4/L7 network policy enforcement. |
+| **[ntop/ntopng](https://github.com/ntop/ntopng)** | [![GitHub stars](https://img.shields.io/github/stars/ntop/ntopng?style=social&color=white)](https://github.com/ntop/ntopng/stargazers) | 📊 **High-Speed Traffic & Anomaly Analysis:** Real-time NetFlow/sFlow/IPFIX collector with volumetric flood detection and behavioral alerting. |
+| **[OISF/suricata](https://github.com/OISF/suricata)** | [![GitHub stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers) | 🛡️ **Multi-Threaded IDS/IPS & Packet Inspection:** High-performance network threat detection engine with AF_PACKET/DPDK/XDP bypass support. |
+| **[facebookincubator/katran](https://github.com/facebookincubator/katran)** | [![GitHub stars](https://img.shields.io/github/stars/facebookincubator/katran?style=social&color=white)](https://github.com/facebookincubator/katran/stargazers) | 🚀 **XDP-Based L4 Load Balancer:** Meta's C++/eBPF L4 load balancer and packet forwarder capable of handling massive packet-per-second (Mpps) floods. |
+| **[FRRouting/frr](https://github.com/FRRouting/frr)** | [![GitHub stars](https://img.shields.io/github/stars/FRRouting/frr?style=social&color=white)](https://github.com/FRRouting/frr/stargazers) | 🌐 **Internet Routing Protocol Suite:** Full-featured BGP-4, BGP Flowspec (`RFC 8955`), and RTBH routing daemon for Linux edge routers. |
+| **[osrg/gobgp](https://github.com/osrg/gobgp)** | [![GitHub stars](https://img.shields.io/github/stars/osrg/gobgp?style=social&color=white)](https://github.com/osrg/gobgp/stargazers) | 🔧 **Go-Based BGP Implementation:** Programmable BGP daemon with gRPC API, native BGP Flowspec, and RPKI support for automated DDoS mitigation. |
+| **[pavel-odintsov/fastnetmon](https://github.com/pavel-odintsov/fastnetmon)** | [![GitHub stars](https://img.shields.io/github/stars/pavel-odintsov/fastnetmon?style=social&color=white)](https://github.com/pavel-odintsov/fastnetmon/stargazers) | 🚨 **High-Performance DDoS Detector:** Sub-second NetFlow/sFlow/IPFIX/mirroring analyzer with automated BGP RTBH and Flowspec announcement triggers. |
+| **[snort3/snort3](https://github.com/snort3/snort3)** | [![GitHub stars](https://img.shields.io/github/stars/snort3/snort3?style=social&color=white)](https://github.com/snort3/snort3/stargazers) | 🔍 **Next-Gen Intrusion Prevention System:** Modular L3/L4/L7 packet inspection and rate-limiting engine for edge and inline DDoS defense. |
+| **[akvorado/akvorado](https://github.com/akvorado/akvorado)** | [![GitHub stars](https://img.shields.io/github/stars/akvorado/akvorado?style=social&color=white)](https://github.com/akvorado/akvorado/stargazers) | 📈 **Flow Collector & Enricher:** Modern NetFlow/IPFIX/sFlow collector with BGP/GeoIP enrichment for ASN-level traffic visibility. |
+| **[Exa-Networks/exabgp](https://github.com/Exa-Networks/exabgp)** | [![GitHub stars](https://img.shields.io/github/stars/Exa-Networks/exabgp?style=social&color=white)](https://github.com/Exa-Networks/exabgp/stargazers) | 🚦 **The BGP Swiss Army Knife:** Python-based BGP route injector widely used to automate RTBH and BGP Flowspec rules from DDoS detectors. |
+| **[pmacct/pmacct](https://github.com/pmacct/pmacct)** | [![GitHub stars](https://img.shields.io/github/stars/pmacct/pmacct?style=social&color=white)](https://github.com/pmacct/pmacct/stargazers) | 📡 **Passive Network Telemetry Suite:** Multi-purpose NetFlow/sFlow/IPFIX/BGP/BMP collector for ISP-scale traffic accounting and anomaly detection. |
+| **[xdp-project/xdp-tools](https://github.com/xdp-project/xdp-tools)** | [![GitHub stars](https://img.shields.io/github/stars/xdp-project/xdp-tools?style=social&color=white)](https://github.com/xdp-project/xdp-tools/stargazers) | ⚡ **XDP Utilities & Packet Filtering:** Official `xdp-filter`, `xdp-dump`, and `libxdp` toolkit for wire-speed L3/L4 packet dropping in the Linux kernel. |
+| **[CZ-NIC/bird](https://github.com/CZ-NIC/bird)** | [![GitHub stars](https://img.shields.io/github/stars/CZ-NIC/bird?style=social&color=white)](https://github.com/CZ-NIC/bird/stargazers) | 🐦 **BIRD Internet Routing Daemon:** Lightweight, high-speed BGP routing daemon powering IXP route servers, Anycast nodes, and Flowspec/RTBH edge routers. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-BGP-L3-DDOS-Mitigation&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-BGP-L3-DDOS-Mitigation&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome BGP & L3 DDoS Mitigation**! 🙏 If you find this curated list helpful for securing your Autonomous System (ASN), building eBPF/XDP filters, or evaluating Anycast scrubbing providers:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize your own network defense stack
+- 📢 **Share** it with fellow network engineers and SecOps teams
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and research!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please feel free to submit a Pull Request or open an Issue to add new BGP Flowspec tools, eBPF/XDP filters, carrier scrubbing networks, or updated pricing/benchmarks.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, market capitalization, and capacity figures are approximate public estimates intended for comparison and research purposes. Always verify current SLAs, clean-bandwidth tiers, and trial terms directly with each vendor.

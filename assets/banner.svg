@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome BGP and L3 DDoS Mitigation Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="50%" stop-color="#0d172a"/>
+      <stop offset="100%" stop-color="#111f38"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" opacity="0.6"/>
+
+  <!-- Dynamic / Animated Background Orbs -->
+  <circle cx="220" cy="110" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;260;220" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="210" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;940;980" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated BGP / Packet Flow Lines (Background Layer) -->
+  <g fill="none" stroke-width="2" opacity="0.45">
+    <path d="M 40 250 Q 300 180 600 245 T 1160 230" stroke="#38bdf8" stroke-dasharray="10 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="2.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 40 70 Q 350 130 650 65 T 1160 85" stroke="#818cf8" stroke-dasharray="8 12">
+      <animate attributeName="stroke-dashoffset" from="0" to="40" dur="3.2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Animated Scrubbing Nodes (Left & Right Edges, behind text) -->
+  <g opacity="0.75">
+    <circle cx="90" cy="70" r="5" fill="#38bdf8">
+      <animate attributeName="r" values="4;7;4" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1110" cy="235" r="5" fill="#22d3ee">
+      <animate attributeName="r" values="4;7;4" dur="3s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Guaranteed unobstructed) -->
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="138" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome BGP &amp; L3 DDoS Mitigation
+    </text>
+    <rect x="430" y="154" width="340" height="3" rx="1.5" fill="url(#accentGrad)"/>
+    <text x="600" y="192" font-size="19" font-weight="500" fill="#cbd5e1">
+      Anycast Scrubbing • BGP Flowspec &amp; RTBH • eBPF/XDP Wire-Speed Defense
+    </text>
+  </g>
+</svg>
